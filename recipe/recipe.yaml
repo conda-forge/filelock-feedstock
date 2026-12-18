@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.6.0"
+  version: "4.6.2"
 
 package:
   name: filelock
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/f/filelock/filelock-${{ version }}.tar.gz
-  sha256: 2551a23c23cc31420d022ffcbba97c6fc6999a1abb40a2ddeda38a72b91028c5
+  sha256: 0b1f2853ba8e2497316a5c8df19f02c2d658d3c4374a24206a5c8a0b071f874a
 
 build:
   number: 0
@@ -23,6 +23,7 @@ requirements:
     - hatchling >=1.29
     - hatch-fancy-pypi-readme >=25.1
     - python-sbom >=0.1.2
+    - python-sbom-backend >=0.1
     - pip
   run:
     - python >=${{ python_min }}
