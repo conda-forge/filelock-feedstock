@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.6.2"
+  version: "4.7.0"
 
 package:
   name: filelock
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/f/filelock/filelock-${{ version }}.tar.gz
-  sha256: 0b1f2853ba8e2497316a5c8df19f02c2d658d3c4374a24206a5c8a0b071f874a
+  sha256: e8bd243a446fc6d5b72beaf66ea9c8fe861b9c9282cd22866c41e9899182c076
 
 build:
   number: 0
